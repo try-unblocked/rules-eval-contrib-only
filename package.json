@@ -1,5 +1,5 @@
 {
-  "name": "rules-eval-contrib-only",
+  "name": "data-transformer",
   "version": "1.0.0",
-  "description": "Test repository for repo rules evaluation - CONTRIBUTING.md only"
+  "description": "Data transformation utilities"
 }
